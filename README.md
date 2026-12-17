@@ -15,4 +15,4 @@ Estudante de **Administração (UFMA)** e desenvolvedora **Front-end em formaç�
 - **Portfólio publicado:** [lohcorrea08.github.io/portfolio-lorena](https://lohcorrea08.github.io/portfolio-lorena/)
 - **LinkedIn:** [linkedin.com/in/lorena-corrêa-539765366](https://www.linkedin.com/in/lorena-corr%C3%AAa-539765366)
 - **GitHub:** [github.com/lohcorrea08](https://github.com/lohcorrea08)
-- 
+  
